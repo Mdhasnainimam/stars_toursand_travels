@@ -1,0 +1,7 @@
+node_modules/
+scratch/
+stars_toursand_travels-main/
+reference_bundle.js
+.DS_Store
+Thumbs.db
+*.log

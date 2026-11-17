@@ -1,0 +1,20 @@
+{
+  "name": "stars-tours-and-travels",
+  "version": "2.0.0",
+  "description": "Premier Multi-Page Cab Booking & Tour Rental Website for Stars Tours & Travels, Bangalore",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "bangalore-cabs",
+    "outstation-taxi",
+    "airport-cabs",
+    "innova-crysta",
+    "tour-packages",
+    "hampi-special",
+    "travel-website"
+  ],
+  "author": "Stars Tours & Travels",
+  "license": "ISC"
+}
